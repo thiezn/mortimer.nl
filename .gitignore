@@ -3,3 +3,13 @@ build/
 # OS
 .DS_Store
 Thumbs.db
+
+# Cloudflare / local tooling
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.*
+.cloudflare-api-token
+__pycache__/
+*.pyc

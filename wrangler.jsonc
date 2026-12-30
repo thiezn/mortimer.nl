@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers Static Assets: recommended free host for this static site.
+  // No Worker script is needed; files in docs/ are served directly.
+  "name": "mortimer-nl",
+  "compatibility_date": "2026-12-30",
+  "assets": {
+    "directory": "./docs",
+    "not_found_handling": "404-page",
+    // Keep the site's existing .html URLs. `/` is rewritten to index.html.
+    "html_handling": "none"
+  }
+}

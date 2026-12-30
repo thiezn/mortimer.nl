@@ -1,0 +1,2 @@
+# Serve the homepage at / while keeping html_handling none so .html URLs stay canonical.
+/ /index.html 200

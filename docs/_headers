@@ -1,0 +1,33 @@
+# Cloudflare Workers Static Assets headers.
+# Copied into docs/_headers by scripts/build.sh. Rules that match the same
+# request are combined. Cache-Control is detached on static assets so the HTML
+# and asset policies do not get joined.
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; script-src 'none'; style-src 'self'; img-src 'self' https://s.magecdn.com; font-src 'self'; object-src 'none'; connect-src 'self'
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.css
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+
+/*.xml
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+
+/*.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+
+/*.md
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+
+/articles/*.md
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
