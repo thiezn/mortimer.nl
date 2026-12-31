@@ -11,5 +11,3 @@ node_modules/
 .env
 .env.*
 .cloudflare-api-token
-__pycache__/
-*.pyc

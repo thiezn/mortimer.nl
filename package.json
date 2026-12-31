@@ -1,0 +1,11 @@
+{
+  "name": "mortimer-nl",
+  "private": true,
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "deploy": "npm run build && node scripts/deploy.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}
